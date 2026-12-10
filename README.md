@@ -109,12 +109,6 @@ Individual events and webhooks the provider emits.
 - [/webhooks/orders](https://apis.io/channels/olo/webhooks-orders/)
 - [/webhooks/tenders](https://apis.io/channels/olo/webhooks-tenders/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/olo/](https://apis.io/graphqls/olo/olo-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -180,12 +174,13 @@ Postman and Open Collection request collections.
 - [Olo Ordering Accounts Rails API](https://apis.io/collections/olo/postman-olo-rails-api/)
 - [Olo Ordering Accounts Users API](https://apis.io/collections/olo/postman-olo-users-api/)
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Olo — asyncapi rules](https://apis.io/rules/olo/olo-asyncapi-spectral-rules/)
 - [Olo — jsonschema rules](https://apis.io/rules/olo/olo-jsonschema-spectral-rules/)
+- [Olo API Rules](https://apis.io/rules/olo/olo-rules/)
 - [Olo API Rules](https://apis.io/rules/olo/olo-spectral-rules/)
 
 #### Security (3)
@@ -222,7 +217,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://developer.olo.com/)
 - [Support](https://olosupport.zendesk.com/hc/en-us)
 - [Blog](https://www.olo.com/blog)
-- [Security](https://www.olo.com/security/)
+- [Compliance](https://trust.olo.com/)
 - [Trust centre](https://trust.olo.com/)
 - [Terms of service](https://www.olo.com/api-usage-terms/)
 - [Privacy policy](https://www.olo.com/privacy-policy/)
@@ -231,18 +226,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 56.0** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.0 |
-| Contract quality | 70.7 |
+| Contract quality | 75.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 42.1 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 56.0 |
-| Access clarity | 43.4 |
+| Access clarity | 55.3 |
 
-**Agent readiness 31.0** — agent-ready
+**Agent readiness 36.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -252,10 +247,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -267,6 +262,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | half (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 26.8** — Payments
 
