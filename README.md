@@ -174,6 +174,17 @@ Postman and Open Collection request collections.
 - [Olo Ordering Accounts Rails API](https://apis.io/collections/olo/postman-olo-rails-api/)
 - [Olo Ordering Accounts Users API](https://apis.io/collections/olo/postman-olo-users-api/)
 
+#### Overlays (6)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Olo Accounts Api Phrasing Overlay](https://apis.io/overlays/olo/olo-accounts-api-phrasing-overlay/)
+- [Olo Accruals Api Phrasing Overlay](https://apis.io/overlays/olo/olo-accruals-api-phrasing-overlay/)
+- [Olo Brand Api Phrasing Overlay](https://apis.io/overlays/olo/olo-brand-api-phrasing-overlay/)
+- [Olo Promotions Api Phrasing Overlay](https://apis.io/overlays/olo/olo-promotions-api-phrasing-overlay/)
+- [Olo Rails Api Phrasing Overlay](https://apis.io/overlays/olo/olo-rails-api-phrasing-overlay/)
+- [Olo Users Api Phrasing Overlay](https://apis.io/overlays/olo/olo-users-api-phrasing-overlay/)
+
 #### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
